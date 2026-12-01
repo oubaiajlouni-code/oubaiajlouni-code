@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="20" viewBox="0 0 900 20" role="img" aria-hidden="true">
+  <defs>
+    <style><![CDATA[
+      @keyframes pulse-travel {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(920px); }
+      }
+      .pulse-beam {
+        animation: pulse-travel 3.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+    ]]></style>
+
+    <linearGradient id="rail-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0D1117" stop-opacity="0" />
+      <stop offset="12%" stop-color="#1E293B" stop-opacity="1" />
+      <stop offset="88%" stop-color="#1E293B" stop-opacity="1" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="bloom-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="35%" stop-color="#0EA5E9" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#00F5D4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="core-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#F8FAFC" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="pulse-blur" x="-10%" y="-150%" width="120%" height="400%">
+      <feGaussianBlur stdDeviation="2.5" />
+    </filter>
+
+    <clipPath id="rail-clip">
+      <rect x="16" y="0" width="868" height="20" />
+    </clipPath>
+  </defs>
+
+  <!-- Base Rail -->
+  <line x1="16" y1="10" x2="884" y2="10" stroke="url(#rail-grad)" stroke-width="1" />
+  <circle cx="16" cy="10" r="2" fill="#1E293B" />
+  <circle cx="884" cy="10" r="2" fill="#1E293B" />
+
+  <!-- Traveling Light Pulse -->
+  <g clip-path="url(#rail-clip)">
+    <g class="pulse-beam">
+      <rect x="0" y="7" width="200" height="6" rx="3" fill="url(#bloom-grad)" filter="url(#pulse-blur)" />
+      <rect x="25" y="9" width="150" height="2" rx="1" fill="url(#core-grad)" />
+    </g>
+  </g>
+
+  <!-- Center Precision Diamond -->
+  <g transform="translate(450, 10) rotate(45)">
+    <rect x="-2.5" y="-2.5" width="5" height="5" fill="#090C10" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.55" />
+  </g>
+</svg>

@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="System Info and Active Arsenal Overview">
+  <defs>
+    <style><![CDATA[
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      @keyframes cursor-blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes card-shimmer {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(480px); }
+      }
+      @keyframes dot-pulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes pill-border-glow {
+        0%, 100% { stroke: #1E293B; }
+        18% { stroke: #00F5D4; }
+        36% { stroke: #1E293B; }
+      }
+      @keyframes pill-dot-glow {
+        0%, 100% { opacity: 0.45; }
+        18% { opacity: 1; }
+        36% { opacity: 0.45; }
+      }
+      .json-cursor {
+        animation: cursor-blink 1.1s step-end infinite;
+      }
+      .shimmer-left {
+        animation: card-shimmer 7s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      .shimmer-right {
+        animation: card-shimmer 7s cubic-bezier(0.4, 0, 0.2, 1) 3.5s infinite;
+      }
+      .arsenal-indicator {
+        animation: dot-pulse 2.4s ease-in-out infinite;
+      }
+      .pill-1 { animation: pill-border-glow 4.5s ease-in-out 0.0s infinite; }
+      .pill-2 { animation: pill-border-glow 4.5s ease-in-out 0.5s infinite; }
+      .pill-3 { animation: pill-border-glow 4.5s ease-in-out 1.0s infinite; }
+      .pill-4 { animation: pill-border-glow 4.5s ease-in-out 1.5s infinite; }
+      .pill-5 { animation: pill-border-glow 4.5s ease-in-out 2.0s infinite; }
+      .pill-6 { animation: pill-border-glow 4.5s ease-in-out 2.5s infinite; }
+      .pill-7 { animation: pill-border-glow 4.5s ease-in-out 3.0s infinite; }
+      .pill-8 { animation: pill-border-glow 4.5s ease-in-out 3.5s infinite; }
+      .pill-9 { animation: pill-border-glow 4.5s ease-in-out 4.0s infinite; }
+
+      .pdot-1 { animation: pill-dot-glow 4.5s ease-in-out 0.0s infinite; }
+      .pdot-2 { animation: pill-dot-glow 4.5s ease-in-out 0.5s infinite; }
+      .pdot-3 { animation: pill-dot-glow 4.5s ease-in-out 1.0s infinite; }
+      .pdot-4 { animation: pill-dot-glow 4.5s ease-in-out 1.5s infinite; }
+      .pdot-5 { animation: pill-dot-glow 4.5s ease-in-out 2.0s infinite; }
+      .pdot-6 { animation: pill-dot-glow 4.5s ease-in-out 2.5s infinite; }
+      .pdot-7 { animation: pill-dot-glow 4.5s ease-in-out 3.0s infinite; }
+      .pdot-8 { animation: pill-dot-glow 4.5s ease-in-out 3.5s infinite; }
+      .pdot-9 { animation: pill-dot-glow 4.5s ease-in-out 4.0s infinite; }
+    ]]></style>
+
+    <linearGradient id="card-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#090C10" />
+    </linearGradient>
+
+    <linearGradient id="shimmer-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="left-card-clip">
+      <rect x="1" y="1" width="440" height="238" rx="12" />
+    </clipPath>
+
+    <clipPath id="right-card-clip">
+      <rect x="459" y="1" width="440" height="238" rx="12" />
+    </clipPath>
+  </defs>
+
+  <!-- ==================== LEFT CARD: system_info.json ==================== -->
+  <rect x="1" y="1" width="440" height="238" rx="12" fill="url(#card-bg)" stroke="#1E293B" stroke-width="1.2" />
+
+  <g clip-path="url(#left-card-clip)">
+    <rect x="1" y="1" width="440" height="36" fill="#0B1018" />
+    <line x1="1" y1="37" x2="441" y2="37" stroke="#1E293B" stroke-width="1" />
+    <line x1="12" y1="2" x2="430" y2="2" stroke="#F8FAFC" stroke-opacity="0.06" stroke-width="1" />
+    <rect class="shimmer-left" x="1" y="0.5" width="180" height="2" fill="url(#shimmer-sweep)" />
+  </g>
+
+  <!-- Left Card Header -->
+  <text x="18" y="23" class="mono" font-size="11.5" font-weight="700" fill="#00F5D4">{ }</text>
+  <text x="44" y="23" class="mono" font-size="11.5" font-weight="600" fill="#F8FAFC">system_info.json</text>
+  <text x="424" y="22.5" text-anchor="end" class="mono" font-size="9.5" fill="#64748B" letter-spacing="0.4">JSON // UTF-8</text>
+
+  <!-- Line Numbers -->
+  <g class="mono" font-size="10.2" fill="#334155">
+    <text x="16" y="61">01</text>
+    <text x="16" y="80">02</text>
+    <text x="16" y="99">03</text>
+    <text x="16" y="118">04</text>
+    <text x="16" y="137">05</text>
+    <text x="16" y="156">06</text>
+    <text x="16" y="175">07</text>
+    <text x="16" y="194">08</text>
+    <text x="16" y="213">09</text>
+  </g>
+
+  <!-- JSON Content -->
+  <g class="mono" font-size="10.6">
+    <text x="38" y="61" fill="#64748B">{</text>
+
+    <text x="48" y="80">
+      <tspan fill="#38BDF8">"role"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#00F5D4">"Software Engineering Student"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+
+    <text x="48" y="99">
+      <tspan fill="#38BDF8">"location"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#E2E8F0">"Istanbul, TR"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+
+    <text x="48" y="118">
+      <tspan fill="#38BDF8">"focus"</tspan><tspan fill="#64748B">: [</tspan>
+    </text>
+
+    <text x="62" y="137">
+      <tspan fill="#E2E8F0">"Network &amp; Web Security"</tspan><tspan fill="#64748B">,</tspan>
+    </text>
+
+    <text x="62" y="156">
+      <tspan fill="#E2E8F0">"AI Security"</tspan><tspan fill="#64748B">, </tspan><tspan fill="#E2E8F0">"Full-Stack Dev"</tspan>
+    </text>
+
+    <text x="48" y="175" fill="#64748B">],</text>
+
+    <text x="48" y="194">
+      <tspan fill="#38BDF8">"current_track"</tspan><tspan fill="#64748B">: </tspan><tspan fill="#00F5D4">"CompTIA Security+, Linux PrivEsc"</tspan>
+    </text>
+
+    <text x="38" y="213" fill="#64748B">}</text>
+    <rect class="json-cursor" x="49" y="202" width="7" height="13" rx="1" fill="#00F5D4" />
+  </g>
+
+  <!-- ==================== RIGHT CARD: active_arsenal ==================== -->
+  <rect x="459" y="1" width="440" height="238" rx="12" fill="url(#card-bg)" stroke="#1E293B" stroke-width="1.2" />
+
+  <g clip-path="url(#right-card-clip)">
+    <rect x="459" y="1" width="440" height="36" fill="#0B1018" />
+    <line x1="459" y1="37" x2="899" y2="37" stroke="#1E293B" stroke-width="1" />
+    <line x1="470" y1="2" x2="888" y2="2" stroke="#F8FAFC" stroke-opacity="0.06" stroke-width="1" />
+    <g transform="translate(459, 0)">
+      <rect class="shimmer-right" x="0" y="0.5" width="180" height="2" fill="url(#shimmer-sweep)" />
+    </g>
+  </g>
+
+  <!-- Right Card Header -->
+  <rect class="arsenal-indicator" x="477" y="15" width="8" height="8" rx="2" fill="#00F5D4" />
+  <text x="493" y="23" class="mono" font-size="11.5" font-weight="600" fill="#F8FAFC">active_arsenal</text>
+  <text x="881" y="22.5" text-anchor="end" class="mono" font-size="9.5" fill="#00F5D4" fill-opacity="0.85" letter-spacing="0.4">9 MODULES</text>
+
+  <!-- Row 1 Pills -->
+  <g>
+    <rect class="pill-1" x="478" y="56" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-1" cx="492" cy="75" r="2.8" fill="#00F5D4" />
+    <text x="502" y="79" class="mono" font-size="11" fill="#F8FAFC">Python</text>
+  </g>
+  <g>
+    <rect class="pill-2" x="616" y="56" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-2" cx="630" cy="75" r="2.8" fill="#38BDF8" />
+    <text x="640" y="79" class="mono" font-size="11" fill="#F8FAFC">JS / TS</text>
+  </g>
+  <g>
+    <rect class="pill-3" x="754" y="56" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-3" cx="768" cy="75" r="2.8" fill="#00F5D4" />
+    <text x="778" y="79" class="mono" font-size="11" fill="#F8FAFC">React</text>
+  </g>
+
+  <!-- Row 2 Pills -->
+  <g>
+    <rect class="pill-4" x="478" y="106" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-4" cx="492" cy="125" r="2.8" fill="#38BDF8" />
+    <text x="502" y="129" class="mono" font-size="11" fill="#F8FAFC">Node.js</text>
+  </g>
+  <g>
+    <rect class="pill-5" x="616" y="106" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-5" cx="630" cy="125" r="2.8" fill="#00F5D4" />
+    <text x="640" y="129" class="mono" font-size="11" fill="#F8FAFC">Linux / WSL2</text>
+  </g>
+  <g>
+    <rect class="pill-6" x="754" y="106" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-6" cx="768" cy="125" r="2.8" fill="#38BDF8" />
+    <text x="778" y="129" class="mono" font-size="11" fill="#F8FAFC">Wireshark</text>
+  </g>
+
+  <!-- Row 3 Pills -->
+  <g>
+    <rect class="pill-7" x="478" y="156" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-7" cx="492" cy="175" r="2.8" fill="#00F5D4" />
+    <text x="502" y="179" class="mono" font-size="11" fill="#F8FAFC">Nmap</text>
+  </g>
+  <g>
+    <rect class="pill-8" x="616" y="156" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-8" cx="630" cy="175" r="2.8" fill="#38BDF8" />
+    <text x="640" y="179" class="mono" font-size="11" fill="#F8FAFC">Burp Suite</text>
+  </g>
+  <g>
+    <rect class="pill-9" x="754" y="156" width="126" height="38" rx="8" fill="#090C10" stroke="#1E293B" stroke-width="1.1" />
+    <circle class="pdot-9" cx="768" cy="175" r="2.8" fill="#00F5D4" />
+    <text x="778" y="179" class="mono" font-size="11" fill="#F8FAFC">ESP32 / C++</text>
+  </g>
+
+  <!-- Right Card Footer Strip -->
+  <line x1="478" y1="205" x2="880" y2="205" stroke="#1E293B" stroke-width="1" stroke-opacity="0.6" />
+  <text x="478" y="222" class="mono" font-size="9.5" letter-spacing="0.4">
+    <tspan fill="#64748B">STATUS: </tspan>
+    <tspan fill="#00F5D4">ARMED</tspan>
+    <tspan fill="#64748B"> // FULL_STACK + OFFSEC</tspan>
+  </text>
+  <text x="880" y="222" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">VER: 2.6</text>
+</svg>

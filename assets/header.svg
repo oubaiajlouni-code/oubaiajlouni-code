@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Oubai Ajlouni — Software Engineering Student specializing in Cybersecurity and Web Systems">
+  <defs>
+    <style><![CDATA[
+      .mono {
+        font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+      }
+      .sans {
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+      @keyframes scanline-glide {
+        0% { transform: translateY(-64px); opacity: 0; }
+        12% { opacity: 1; }
+        88% { opacity: 1; }
+        100% { transform: translateY(236px); opacity: 0; }
+      }
+      @keyframes border-shimmer {
+        0% { transform: translateX(-280px); }
+        100% { transform: translateX(920px); }
+      }
+      @keyframes pulse-ring {
+        0% { transform: scale(1); opacity: 0.75; }
+        75% { transform: scale(2.4); opacity: 0; }
+        100% { transform: scale(2.4); opacity: 0; }
+      }
+      @keyframes dot-breathe {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 1; }
+      }
+      @keyframes type-reveal {
+        0% { transform: translateX(-166px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes cursor-move {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(166px); }
+      }
+      @keyframes cursor-blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes fade-up {
+        0% { opacity: 0; transform: translateY(8px); }
+        100% { opacity: 1; transform: translateY(0px); }
+      }
+      @keyframes hud-spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+      @keyframes hud-spin-rev {
+        0% { transform: rotate(360deg); }
+        100% { transform: rotate(0deg); }
+      }
+      .scanline {
+        animation: scanline-glide 8s linear infinite;
+      }
+      .top-shimmer {
+        animation: border-shimmer 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+      }
+      .status-ring {
+        animation: pulse-ring 2.2s ease-out infinite;
+      }
+      .status-dot {
+        animation: dot-breathe 2.2s ease-in-out infinite;
+      }
+      .cmd-reveal-rect {
+        animation: type-reveal 1.5s steps(19, end) 0.25s both;
+      }
+      .term-cursor {
+        animation:
+          cursor-move 1.5s steps(19, end) 0.25s both,
+          cursor-blink 1.05s step-end 1.85s infinite;
+      }
+      .hero-name {
+        animation: fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) 1.85s both;
+      }
+      .hero-sub {
+        animation: fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) 2.15s both;
+      }
+      .hero-meta {
+        animation: fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) 2.45s both;
+      }
+      .reticle-cw {
+        animation: hud-spin 28s linear infinite;
+      }
+      .reticle-ccw {
+        animation: hud-spin-rev 20s linear infinite;
+      }
+    ]]></style>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#090C10" />
+    </linearGradient>
+
+    <radialGradient id="ambient-glow" cx="84%" cy="30%" r="45%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.08" />
+      <stop offset="55%" stop-color="#0EA5E9" stop-opacity="0.025" />
+      <stop offset="100%" stop-color="#090C10" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="scanline-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.055" />
+      <stop offset="85%" stop-color="#00F5D4" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </linearGradient>
+
+    <linearGradient id="shimmer-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5D4" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </linearGradient>
+
+    <pattern id="tech-grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-width="0.6" stroke-opacity="0.055" />
+    </pattern>
+
+    <radialGradient id="grid-fade" cx="55%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="1" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.15" />
+    </radialGradient>
+
+    <mask id="grid-mask">
+      <rect x="0" y="38" width="900" height="222" fill="url(#grid-fade)" />
+    </mask>
+
+    <filter id="mint-glow" x="-15%" y="-30%" width="130%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="window-body-clip">
+      <rect x="2" y="38" width="896" height="220" rx="10" />
+    </clipPath>
+
+    <clipPath id="shell-clip">
+      <rect x="1" y="1" width="898" height="258" rx="12" />
+    </clipPath>
+
+    <clipPath id="cmd-clip">
+      <rect class="cmd-reveal-rect" x="44" y="68" width="166" height="28" />
+    </clipPath>
+  </defs>
+
+  <!-- Outer Window Shell -->
+  <rect x="1" y="1" width="898" height="258" rx="12" fill="url(#bg-grad)" stroke="#1E293B" stroke-width="1.2" />
+
+  <!-- Subtle Top Glass Highlight & Animated Shimmer -->
+  <g clip-path="url(#shell-clip)">
+    <line x1="16" y1="2" x2="884" y2="2" stroke="#F8FAFC" stroke-opacity="0.06" stroke-width="1" />
+    <rect class="top-shimmer" x="0" y="0.5" width="240" height="2" fill="url(#shimmer-grad)" />
+  </g>
+
+  <!-- Interior Atmosphere -->
+  <g clip-path="url(#window-body-clip)">
+    <rect x="0" y="38" width="900" height="222" fill="url(#tech-grid)" mask="url(#grid-mask)" />
+    <rect x="0" y="38" width="900" height="222" fill="url(#ambient-glow)" />
+    <rect class="scanline" x="0" y="38" width="900" height="56" fill="url(#scanline-grad)" />
+
+    <!-- Right-side Minimalist HUD Reticle & Telemetry -->
+    <g transform="translate(790, 134)" opacity="0.28">
+      <circle cx="0" cy="0" r="58" fill="none" stroke="#1E293B" stroke-width="1" />
+      <g class="reticle-cw">
+        <circle cx="0" cy="0" r="46" fill="none" stroke="#00F5D4" stroke-width="0.9" stroke-dasharray="10 8 3 8" stroke-opacity="0.65" />
+      </g>
+      <g class="reticle-ccw">
+        <circle cx="0" cy="0" r="32" fill="none" stroke="#38BDF8" stroke-width="0.8" stroke-dasharray="18 12" stroke-opacity="0.5" />
+      </g>
+      <circle cx="0" cy="0" r="3" fill="#00F5D4" fill-opacity="0.7" />
+      <line x1="-66" y1="0" x2="-52" y2="0" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.5" />
+      <line x1="52" y1="0" x2="66" y2="0" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.5" />
+      <line x1="0" y1="-66" x2="0" y2="-52" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.5" />
+      <line x1="0" y1="52" x2="0" y2="66" stroke="#94A3B8" stroke-width="0.8" stroke-opacity="0.5" />
+    </g>
+
+    <g class="mono" font-size="9" fill="#64748B" opacity="0.55" text-anchor="end">
+      <text x="712" y="114">NODE // 0x4F41</text>
+      <text x="712" y="131">SEC_LEVEL: HIGH</text>
+      <text x="712" y="148">ENC: AES-256-GCM</text>
+    </g>
+  </g>
+
+  <!-- Corner HUD Brackets -->
+  <path d="M 14 52 L 14 45 L 21 45" fill="none" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.45" />
+  <path d="M 886 52 L 886 45 L 879 45" fill="none" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.45" />
+  <path d="M 14 238 L 14 245 L 21 245" fill="none" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.45" />
+  <path d="M 886 238 L 886 245 L 879 245" fill="none" stroke="#00F5D4" stroke-width="1" stroke-opacity="0.45" />
+
+  <!-- Top Terminal Chrome -->
+  <g clip-path="url(#shell-clip)">
+    <rect x="1" y="1" width="898" height="37" fill="#0B1018" />
+    <line x1="1" y1="38" x2="899" y2="38" stroke="#1E293B" stroke-width="1" />
+  </g>
+
+  <!-- Traffic Light Dots -->
+  <circle cx="22" cy="20" r="4.5" fill="#EF4444" fill-opacity="0.75" />
+  <circle cx="38" cy="20" r="4.5" fill="#F59E0B" fill-opacity="0.75" />
+  <circle cx="54" cy="20" r="4.5" fill="#00F5D4" fill-opacity="0.78" />
+
+  <!-- Terminal Window Title -->
+  <text x="450" y="24" text-anchor="middle" class="mono" font-size="11" fill="#64748B" letter-spacing="0.4">oubai@sec: ~/profile — zsh</text>
+
+  <!-- Status Pill -->
+  <rect x="634" y="9" width="248" height="21" rx="10.5" fill="#090C10" stroke="#1E293B" stroke-width="1" />
+  <g transform="translate(648, 19.5)">
+    <circle class="status-ring" cx="0" cy="0" r="3.4" fill="none" stroke="#00F5D4" stroke-width="1.2" />
+    <circle class="status-dot" cx="0" cy="0" r="3.2" fill="#00F5D4" />
+  </g>
+  <text x="660" y="23" class="mono" font-size="9.2" letter-spacing="0.4">
+    <tspan fill="#94A3B8">STATUS: </tspan>
+    <tspan fill="#00F5D4" font-weight="600">ONLINE // SECURING SYSTEMS</tspan>
+  </text>
+
+  <!-- Hero Terminal Typing Command -->
+  <g clip-path="url(#cmd-clip)">
+    <text x="44" y="88" class="mono" font-size="14" textLength="102" lengthAdjust="spacing">
+      <tspan fill="#00F5D4" font-weight="600">oubai@sec</tspan><tspan fill="#64748B">:</tspan><tspan fill="#38BDF8">~</tspan><tspan fill="#64748B">$</tspan>
+    </text>
+    <text x="154" y="88" class="mono" font-size="14" fill="#F8FAFC" textLength="52" lengthAdjust="spacing">whoami</text>
+  </g>
+  <rect class="term-cursor" x="44" y="74" width="8" height="16" rx="1.5" fill="#00F5D4" />
+
+  <!-- Hero Identity -->
+  <g class="hero-name">
+    <rect x="30" y="117" width="3" height="38" rx="1.5" fill="#00F5D4" filter="url(#mint-glow)" />
+    <text x="44" y="150" class="sans" font-size="42" font-weight="800" fill="#F8FAFC" letter-spacing="3.5">OUBAI AJLOUNI</text>
+  </g>
+
+  <!-- Subtitle -->
+  <text x="44" y="182" class="sans hero-sub" font-size="15.5" font-weight="500" letter-spacing="0.3">
+    <tspan fill="#94A3B8">Software Engineering Student</tspan>
+    <tspan fill="#00F5D4" dx="8" dy="0">•</tspan>
+    <tspan fill="#CBD5E1" dx="8" dy="0">Cybersecurity &amp; Web Systems</tspan>
+  </text>
+
+  <!-- Bottom Telemetry Footer Strip -->
+  <line x1="30" y1="208" x2="870" y2="208" stroke="#1E293B" stroke-width="1" stroke-opacity="0.7" />
+  <g class="mono hero-meta" font-size="10" letter-spacing="0.6">
+    <text x="30" y="232">
+      <tspan fill="#64748B">DOMAIN: </tspan>
+      <tspan fill="#94A3B8">CYBERSEC // WEB // AI-IOT</tspan>
+    </text>
+    <text x="348" y="232">
+      <tspan fill="#64748B">LOC: </tspan>
+      <tspan fill="#94A3B8">ISTANBUL, TR</tspan>
+    </text>
+    <text x="870" y="232" text-anchor="end">
+      <tspan fill="#64748B">ACCESS: </tspan>
+      <tspan fill="#00F5D4">PUBLIC_KEY_VERIFIED</tspan>
+    </text>
+  </g>
+</svg>
