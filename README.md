@@ -91,7 +91,7 @@
   <img src="https://img.shields.io/badge/Email-141A21?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
 </a>
 &nbsp;
-<a href="https://tryhackme.com/p/oubaiajlouni](https://tryhackme.com/p/obayajlouni2006">
+<a href="https://tryhackme.com/p/obayajlouni2006">
   <img src="https://img.shields.io/badge/TryHackMe-141A21?style=for-the-badge&logo=tryhackme&logoColor=88CC14" alt="TryHackMe" />
 </a>
 
